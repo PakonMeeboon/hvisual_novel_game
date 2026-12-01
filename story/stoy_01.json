@@ -1,0 +1,24 @@
+[ 
+	{"speaker": "stick", "text": "hi!"},
+	{"speaker": "apple", "text": "ah... hello?"},
+	{"speaker": "stick", "text": "hi!"},
+	{ "choices":
+		[
+			{"text": "fist choice.", "goto": "first_choice"},
+			{"text": "Second choice.", "goto": "Second_choice"}
+		]
+	},
+	{"anchor": "first_choice"},
+	{"speaker": "apple", "text": "first_choice1"},
+	{"speaker": "stick", "text": "first_choice2"},
+	{"goto": "end"},
+	
+	{"anchor": "Second_choice"},
+	{"speaker": "stick", "text": "Second_choice3"},
+	{"speaker": "stick", "text": "Second_choice4"},
+	{"speaker": "stick", "text": "wow"},
+	{"goto": "end"},
+	
+	{"anchor": "end"},
+	{"speaker": "stick", "text": "wow123"},
+]

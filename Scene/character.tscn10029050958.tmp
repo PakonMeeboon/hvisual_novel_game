@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://6o4ijvb1cbye"]
+
+[ext_resource type="Script" uid="uid://0q0yf2sqcl1o" path="res://Scripts/character.gd" id="1_1cgd8"]
+[ext_resource type="SpriteFrames" uid="uid://crsswcskeox8t" path="res://sprites/apple_sprite_frames.tres" id="2_b6o27"]
+
+[node name="character" type="Node2D" unique_id=1306535852]
+script = ExtResource("1_1cgd8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1652208766]
+position = Vector2(-9.536743e-07, 2)
+scale = Vector2(0.13397022, 0.10348861)
+sprite_frames = ExtResource("2_b6o27")
+animation = &"idle"

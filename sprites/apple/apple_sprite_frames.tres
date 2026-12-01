@@ -1,0 +1,31 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://crsswcskeox8t"]
+
+[ext_resource type="Texture2D" uid="uid://juh80ov4ub7n" path="res://sprites/apple/idle/apple01.png" id="1_m7lx0"]
+[ext_resource type="Texture2D" uid="uid://dunt8hrffskgi" path="res://sprites/apple/idle/apple01_idle.png" id="2_i68h6"]
+[ext_resource type="Texture2D" uid="uid://cbgye63ufll7k" path="res://sprites/apple/taking/apple01.png" id="3_i5yub"]
+[ext_resource type="Texture2D" uid="uid://clessgy7lgml6" path="res://sprites/apple/taking/apple01_take.png" id="4_6gjdx"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_m7lx0")
+}, {
+"duration": 10.0,
+"texture": ExtResource("2_i68h6")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_i5yub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_6gjdx")
+}],
+"loop": 1,
+"name": &"talking",
+"speed": 5.0
+}]

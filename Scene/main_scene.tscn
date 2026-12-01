@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dxs8uykf7vqlp"]
+
+[ext_resource type="Script" uid="uid://cjxgh5c5olrtm" path="res://Scripts/main_scene.gd" id="1_06yma"]
+[ext_resource type="PackedScene" uid="uid://6o4ijvb1cbye" path="res://Scene/character.tscn" id="2_4kvl3"]
+[ext_resource type="PackedScene" uid="uid://i46wj63u8vgh" path="res://Scene/dialog_ui.tscn" id="3_lttqn"]
+
+[node name="main_scene" type="Node2D" unique_id=1155032407]
+script = ExtResource("1_06yma")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1493795380]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=931883609]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=952117862]
+
+[node name="Control" type="Control" parent="CanvasLayer2" unique_id=247159146]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="character_sprite" parent="CanvasLayer2/Control" unique_id=1306535852 instance=ExtResource("2_4kvl3")]
+unique_name_in_owner = true
+position = Vector2(376, -112)
+scale = Vector2(2, 2)
+
+[node name="DialogUI" parent="CanvasLayer2" unique_id=1051924730 instance=ExtResource("3_lttqn")]
+unique_name_in_owner = true

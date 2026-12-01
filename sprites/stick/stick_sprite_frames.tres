@@ -1,0 +1,31 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://vfqmauc5ctut"]
+
+[ext_resource type="Texture2D" uid="uid://u7i8nmvoh6e6" path="res://sprites/stick/idle/stick01.png" id="1_drqx4"]
+[ext_resource type="Texture2D" uid="uid://dt8lleqxo0gvc" path="res://sprites/stick/idle/stick02_ldel.png" id="2_6dva6"]
+[ext_resource type="Texture2D" uid="uid://v4eefm6m5tbg" path="res://sprites/stick/taking/stick01.png" id="3_rgbuq"]
+[ext_resource type="Texture2D" uid="uid://ua2hl2gix2rb" path="res://sprites/stick/taking/stick02_take.png" id="4_64a13"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_drqx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6dva6")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_rgbuq")
+}, {
+"duration": 10.0,
+"texture": ExtResource("4_64a13")
+}],
+"loop": 1,
+"name": &"talking",
+"speed": 5.0
+}]

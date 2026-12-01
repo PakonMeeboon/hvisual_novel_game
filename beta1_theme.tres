@@ -1,0 +1,46 @@
+[gd_resource type="Theme" format=3 uid="uid://d3hcmp3lon66u"]
+
+[ext_resource type="FontFile" uid="uid://kgqbas0dg7d6" path="res://font/rpg-maker-2k.otf" id="1_k4bkh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6kui3"]
+bg_color = Color(0.27112573, 0.653046, 0.78419703, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iiddy"]
+bg_color = Color(0.91326773, 0.44894153, 0.20764065, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3wwpb"]
+bg_color = Color(0.12765965, 0.3892207, 0.25336722, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0xb22"]
+bg_color = Color(0.30699912, 0.6854841, 0.5098161, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lxxeq"]
+bg_color = Color(0.13353693, 0.27907032, 0.16252407, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j2q5q"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 30.0
+content_margin_bottom = 20.0
+bg_color = Color(0, 0, 0, 0.2901961)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.15104884, 0.36425844, 0.17776, 1)
+
+[resource]
+Button/font_sizes/font_size = 35
+Button/fonts/font = ExtResource("1_k4bkh")
+Button/styles/disabled = SubResource("StyleBoxFlat_6kui3")
+Button/styles/focus = SubResource("StyleBoxFlat_iiddy")
+Button/styles/hover = SubResource("StyleBoxFlat_3wwpb")
+Button/styles/normal = SubResource("StyleBoxFlat_0xb22")
+Button/styles/pressed = SubResource("StyleBoxFlat_lxxeq")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_j2q5q")
+RichTextLabel/font_sizes/normal_font_size = 18
+RichTextLabel/fonts/normal_font = ExtResource("1_k4bkh")

@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://i46wj63u8vgh"]
+
+[ext_resource type="Theme" uid="uid://d3hcmp3lon66u" path="res://beta1_theme.tres" id="1_ewnsd"]
+[ext_resource type="Script" uid="uid://cpy3ihb8ebscg" path="res://Scripts/dialog_ui.gd" id="2_ka2oh"]
+[ext_resource type="PackedScene" uid="uid://b464bfja3lrs0" path="res://Scene/player_choice.tscn" id="3_06lel"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_mtxtx"]
+font_size = 25
+
+[node name="DialogUI" type="Control" unique_id=1051924730]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_ewnsd")
+script = ExtResource("2_ka2oh")
+
+[node name="ChoiceContainer" type="CenterContainer" parent="." unique_id=884426462]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.347
+anchor_right = 0.5
+anchor_bottom = 0.347
+offset_left = -350.0
+offset_top = -168.856
+offset_right = 350.0
+offset_bottom = 169.144
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Choicelist" type="VBoxContainer" parent="ChoiceContainer" unique_id=193165697]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Button" parent="ChoiceContainer/Choicelist" unique_id=2026943294 instance=ExtResource("3_06lel")]
+visible = false
+layout_mode = 2
+
+[node name="dialog_box" type="PanelContainer" parent="." unique_id=651725951]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 58.0
+offset_top = -199.0
+offset_right = -44.0
+offset_bottom = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Dialogline" type="RichTextLabel" parent="dialog_box" unique_id=1770584735]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+text = " [b]this[/b] [i]is [/i] my[wave] d[/wave][shake]ialog[shake]"
+
+[node name="speaker_box" type="Control" parent="." unique_id=558617931]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 59.0
+offset_top = -266.0
+offset_right = 262.0
+offset_bottom = -202.0
+grow_vertical = 0
+
+[node name="Polygon2D" type="Polygon2D" parent="speaker_box" unique_id=674022446]
+position = Vector2(1, 8)
+color = Color(0, 0, 0, 0.2901961)
+polygon = PackedVector2Array(0, 0, 175, 0, 200, 50, 0, 50)
+
+[node name="SpeakerName" type="Label" parent="speaker_box" unique_id=1028429806]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.5
+offset_top = -17.0
+offset_right = 26.5
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "name"
+label_settings = SubResource("LabelSettings_mtxtx")
+
+[node name="Control" type="Control" parent="." unique_id=2066207186]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Polygon2D" type="Polygon2D" parent="Control" unique_id=2005416054]
+position = Vector2(-82, -29)
+polygon = PackedVector2Array(15, 0, 35, 0, 25, 25)
