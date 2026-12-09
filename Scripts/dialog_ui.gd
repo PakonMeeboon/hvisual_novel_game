@@ -36,7 +36,7 @@ func _process(delta):
 				var current_char = dialog_line.text[current_visible_characters - 1]
 				if current_visible_characters < dialog_line.text.length():
 					var next_char = dialog_line.text[current_visible_characters]	
-					if NO_SOUND_CHARS.has(current_char) and next_char == "":
+					if NO_SOUND_CHARS.has(current_char) and next_char == " ":
 						text_timer.stop()
 						Sentence_Pause_Timer.start()
 
