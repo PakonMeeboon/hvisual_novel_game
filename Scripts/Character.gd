@@ -11,10 +11,12 @@ enum Name {
 const  CHARACTER_DETAILS : Dictionary = {
 	Name.STICK: {
 		"name": "stick",
+		"gender" : "female",
 		"sprite_frames" : preload("res://sprites/stick/stick_sprite_frames.tres")
 	},
 	Name.APPLE: {
 		"name": "apple",
+		"gender" : "male",
 		"sprite_frames" : preload("res://sprites/apple/apple_sprite_frames.tres")
 	}
 	
