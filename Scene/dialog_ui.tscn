@@ -29,6 +29,7 @@ wait_time = 0.1
 
 [node name="TextPlaySound" type="AudioStreamPlayer" parent="." unique_id=910443341]
 unique_name_in_owner = true
+volume_db = -20.0
 script = ExtResource("3_aie6w")
 
 [node name="ChoiceContainer" type="CenterContainer" parent="." unique_id=884426462]

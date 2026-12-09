@@ -2,6 +2,7 @@ extends Node2D
 
 @onready var character_sprite = %character_sprite
 @onready var dialog_ui = %DialogUI
+@onready var next_sentence_Sound = %NextSentenceSound
 
 var dialog_index : int = 0
 
@@ -25,6 +26,7 @@ func _input(event: InputEvent) -> void:
 		else:
 			if dialog_index < len(dialog_lines) - 1:
 				dialog_index += 1
+				next_sentence_Sound.play()
 				process_current_line()
 
 
