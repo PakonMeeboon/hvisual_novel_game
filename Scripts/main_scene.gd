@@ -93,3 +93,4 @@ func _on_animation_done():
 func _on_choice_selected(anchor: String):
 	dialog_index = get_anchor_position(anchor)
 	process_current_line()
+	next_sentence_Sound.play()
