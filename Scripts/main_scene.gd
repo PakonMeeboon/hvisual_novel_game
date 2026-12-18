@@ -1,5 +1,6 @@
 extends Node2D
 
+@onready var background = %backgound
 @onready var character_sprite = %character_sprite
 @onready var dialog_ui = %DialogUI
 @onready var next_sentence_Sound = %NextSentenceSound
@@ -31,8 +32,20 @@ func _input(event: InputEvent) -> void:
 
 
 func process_current_line():
+	if dialog_index >= dialog_lines.size() or dialog_index < 0:
+		printerr("Error: dialog_index out of bounds :  ", dialog_index)
+		return
 	var line = dialog_lines[dialog_index]
-	#check if this goto command
+	
+	if line.has("next_scence"):
+		return
+	#check if we need to change bg
+	if line.has("backgound"):
+		background.texture = line["backgound"] + ".png" #47:15
+		dialog_index += 1
+		process_current_line()
+		pass
+	#check if this goto command 
 	if line.has("goto"):
 		dialog_index = get_anchor_position(line["goto"])
 		process_current_line()
@@ -43,14 +56,26 @@ func process_current_line():
 		dialog_index +=1
 		process_current_line()
 		return
-	
+	if line.has("show_character"):
+		var character_name = Character.get_enum_from_string(line["show_character"])
+		character_sprite.change_character(character_name, false , line.get("expression", ""))
+	elif line.has("speaker"):
+		var character_name = Character.get_enum_from_string(line["speaker"])
+		character_sprite.change_character(character_name, true, line.get("expression", ""))
+		
+		
 	if line.has("choices"):
 		#display choices
 		dialog_ui.display_choices(line["choices"])
+		
+	elif  line.has("text"):
+		var speaker_name = Character.get_enum_from_string(line["speaker"])
+		dialog_ui.change_line(speaker_name, line["text"])
 	else:
-		var character_name = Character.get_enum_from_string(line["speaker"])
-		dialog_ui.change_line(character_name, line["text"])
-		character_sprite.change_character(character_name)
+		dialog_index += 1
+		process_current_line()
+		return
+
 
 func get_anchor_position(anchor: String):
 	#find anchor entry with matching name
