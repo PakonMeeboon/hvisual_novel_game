@@ -3,6 +3,8 @@
 [ext_resource type="Theme" uid="uid://d3hcmp3lon66u" path="res://beta1_theme.tres" id="1_l6kt2"]
 
 [node name="Button" type="Button" unique_id=2026943294]
-custom_minimum_size = Vector2(700, 50)
+custom_minimum_size = Vector2(700, 70)
+offset_right = 800.0
+offset_bottom = 70.0
 theme = ExtResource("1_l6kt2")
 text = "this is the first choice."

@@ -42,8 +42,8 @@ grow_vertical = 0
 
 [node name="character_sprite" parent="CanvasLayer2/Control" unique_id=1306535852 instance=ExtResource("2_4kvl3")]
 unique_name_in_owner = true
-position = Vector2(376, -112)
-scale = Vector2(2, 2)
+position = Vector2(400, -250)
+scale = Vector2(2.5, 2.5)
 
 [node name="DialogUI" parent="CanvasLayer2" unique_id=1051924730 instance=ExtResource("3_lttqn")]
 unique_name_in_owner = true

@@ -41,7 +41,9 @@ func process_current_line():
 		return
 	#check if we need to change bg
 	if line.has("backgound"):
-		background.texture = line["backgound"] + ".png" #47:15
+		
+		var backgound_file = "res://img_bg" + line["backgound"] + ".png"
+		background.texture = load(backgound_file)
 		dialog_index += 1
 		process_current_line()
 		pass

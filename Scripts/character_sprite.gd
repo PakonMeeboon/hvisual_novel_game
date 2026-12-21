@@ -15,7 +15,7 @@ func change_character(charcter_name : Character.Name, is_talking : bool, express
 	# if the cha has sprite_frames update animation_sprite and plat animation
 	if sprite_frames:
 		sprite.sprite_frames = sprite_frames
-		if sprite.sprite_frames.has.animation(animation_name):
+		if sprite.sprite_frames.has_animation(animation_name):
 			sprite.play(animation_name)
 		else:
 			sprite.play(stance)

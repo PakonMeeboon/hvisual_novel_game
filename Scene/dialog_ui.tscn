@@ -4,15 +4,28 @@
 [ext_resource type="Script" uid="uid://cpy3ihb8ebscg" path="res://Scripts/dialog_ui.gd" id="2_ka2oh"]
 [ext_resource type="PackedScene" uid="uid://b464bfja3lrs0" path="res://Scene/player_choice.tscn" id="3_06lel"]
 [ext_resource type="Script" uid="uid://ds5kasvyu1eyl" path="res://Scripts/text_play_sound.gd" id="3_aie6w"]
+[ext_resource type="FontFile" uid="uid://dm8j6j6rt2lk8" path="res://font/W95FA-Bold.otf" id="5_fq5rq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2y5r"]
+content_margin_left = 40.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0, 0, 0, 0.15686275)
 
 [sub_resource type="LabelSettings" id="LabelSettings_mtxtx"]
-font_size = 25
+font = ExtResource("5_fq5rq")
+font_size = 40
 
 [node name="DialogUI" type="Control" unique_id=1051924730]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -16.0
+offset_top = -10.0
+offset_right = -16.0
+offset_bottom = -10.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_ewnsd")
@@ -39,10 +52,10 @@ anchor_left = 0.5
 anchor_top = 0.347
 anchor_right = 0.5
 anchor_bottom = 0.347
-offset_left = -350.0
+offset_left = -400.0
 offset_top = -168.856
-offset_right = 350.0
-offset_bottom = 169.144
+offset_right = 400.0
+offset_bottom = 219.16
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -53,20 +66,23 @@ theme_override_constants/separation = 40
 
 [node name="Button" parent="ChoiceContainer/Choicelist" unique_id=2026943294 instance=ExtResource("3_06lel")]
 visible = false
+custom_minimum_size = Vector2(800, 70)
 layout_mode = 2
 
 [node name="dialog_box" type="PanelContainer" parent="." unique_id=651725951]
 layout_mode = 1
-anchors_preset = 12
+anchors_preset = 7
+anchor_left = 0.5
 anchor_top = 1.0
-anchor_right = 1.0
+anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 58.0
-offset_top = -199.0
-offset_right = -44.0
-offset_bottom = -23.0
+offset_left = -624.0
+offset_top = -254.0
+offset_right = 656.0
+offset_bottom = 10.0
 grow_horizontal = 2
 grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_a2y5r")
 
 [node name="Dialogline" type="RichTextLabel" parent="dialog_box" unique_id=1770584735]
 unique_name_in_owner = true
@@ -79,15 +95,16 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = 59.0
-offset_top = -266.0
-offset_right = 262.0
-offset_bottom = -202.0
+offset_left = 18.0
+offset_top = -320.0
+offset_right = 235.76501
+offset_bottom = -256.0
 grow_vertical = 0
 
 [node name="Polygon2D" type="Polygon2D" parent="speaker_box" unique_id=674022446]
-position = Vector2(1, 8)
-color = Color(0, 0, 0, 0.2901961)
+position = Vector2(-2.9999998, 0)
+scale = Vector2(1.155, 1.32)
+color = Color(0.078431375, 0.078431375, 0.078431375, 0.23529412)
 polygon = PackedVector2Array(0, 0, 175, 0, 200, 50, 0, 50)
 
 [node name="SpeakerName" type="Label" parent="speaker_box" unique_id=1028429806]
@@ -98,14 +115,16 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -42.5
+offset_left = -96.88251
 offset_top = -17.0
-offset_right = 26.5
-offset_bottom = 18.0
+offset_right = 67.11749
+offset_bottom = 22.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_ewnsd")
 text = "name"
 label_settings = SubResource("LabelSettings_mtxtx")
+horizontal_alignment = 1
 
 [node name="Control" type="Control" parent="." unique_id=2066207186]
 layout_mode = 1
@@ -118,7 +137,3 @@ offset_left = -40.0
 offset_top = -40.0
 grow_horizontal = 0
 grow_vertical = 0
-
-[node name="Polygon2D" type="Polygon2D" parent="Control" unique_id=2005416054]
-position = Vector2(-82, -29)
-polygon = PackedVector2Array(15, 0, 35, 0, 25, 25)

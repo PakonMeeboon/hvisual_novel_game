@@ -7,7 +7,7 @@
 script = ExtResource("1_1cgd8")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1652208766]
-position = Vector2(18, -19)
+position = Vector2(1.9073486e-06, 0)
 scale = Vector2(0.13397022, 0.10348861)
 sprite_frames = ExtResource("2_b6o27")
 animation = &"talking"
