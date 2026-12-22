@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cjxgh5c5olrtm" path="res://Scripts/main_scene.gd" id="1_06yma"]
 [ext_resource type="PackedScene" uid="uid://6o4ijvb1cbye" path="res://Scene/character.tscn" id="2_4kvl3"]
-[ext_resource type="AudioStream" uid="uid://bwqy83uxdsk5o" path="res://assets/sfx-dink.wav" id="2_lttqn"]
+[ext_resource type="AudioStream" uid="uid://bwqy83uxdsk5o" path="res://assets/sounds/blip_sounds/sfx-dink.wav" id="2_lttqn"]
 [ext_resource type="PackedScene" uid="uid://i46wj63u8vgh" path="res://Scene/dialog_ui.tscn" id="3_lttqn"]
 
 [node name="main_scene" type="Node2D" unique_id=1155032407]

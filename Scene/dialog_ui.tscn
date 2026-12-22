@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cpy3ihb8ebscg" path="res://Scripts/dialog_ui.gd" id="2_ka2oh"]
 [ext_resource type="PackedScene" uid="uid://b464bfja3lrs0" path="res://Scene/player_choice.tscn" id="3_06lel"]
 [ext_resource type="Script" uid="uid://ds5kasvyu1eyl" path="res://Scripts/text_play_sound.gd" id="3_aie6w"]
-[ext_resource type="FontFile" uid="uid://dm8j6j6rt2lk8" path="res://font/W95FA-Bold.otf" id="5_fq5rq"]
+[ext_resource type="FontFile" uid="uid://dm8j6j6rt2lk8" path="res://assets/font/W95FA-Bold.otf" id="5_fq5rq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2y5r"]
 content_margin_left = 40.0

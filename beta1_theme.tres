@@ -1,7 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://d3hcmp3lon66u"]
 
-[ext_resource type="FontFile" uid="uid://kgqbas0dg7d6" path="res://font/rpg-maker-2k.otf" id="1_k4bkh"]
-[ext_resource type="FontFile" uid="uid://b4ow213wchf4e" path="res://font/W95FA.otf" id="2_1kkb6"]
+[ext_resource type="FontFile" uid="uid://kgqbas0dg7d6" path="res://assets/font/rpg-maker-2k.otf" id="1_k4bkh"]
+[ext_resource type="FontFile" uid="uid://b4ow213wchf4e" path="res://assets/font/W95FA.otf" id="2_1kkb6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6kui3"]
 bg_color = Color(0.27112573, 0.653046, 0.78419703, 1)
