@@ -11,6 +11,7 @@ const  ChoiceButtonScene = preload("res://Scene/player_choice.tscn")
 @onready var text_sound = %TextPlaySound
 @onready var text_timer = %TextTimer
 @onready var Sentence_Pause_Timer = %SentencePauseTimer
+@onready var box_dialog = $all_dialog_box
 
 const ANIMATION_SPEED : int = 30
 const NO_SOUND_CHARS : Array = [".","!","?"]
@@ -67,12 +68,14 @@ func  display_choices(choices: Array):
 		choice_list.add_child(choice_buttom)
 		
 	# show choice list
+	box_dialog.hide()
 	choice_list.show()
 func skip_text_animation():
 	dialog_line.visible_ratio = 1
 
 func _on_choice_button_pressed(anchor: String):
 	choice_selected.emit(anchor)
+	box_dialog.show()
 	choice_list.hide()
 
 func _on_text_blip_timeout():

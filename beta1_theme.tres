@@ -1,6 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://d3hcmp3lon66u"]
 
 [ext_resource type="FontFile" uid="uid://kgqbas0dg7d6" path="res://font/rpg-maker-2k.otf" id="1_k4bkh"]
+[ext_resource type="FontFile" uid="uid://b4ow213wchf4e" path="res://font/W95FA.otf" id="2_1kkb6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6kui3"]
 bg_color = Color(0.27112573, 0.653046, 0.78419703, 1)
@@ -42,5 +43,9 @@ Button/styles/hover = SubResource("StyleBoxFlat_3wwpb")
 Button/styles/normal = SubResource("StyleBoxFlat_0xb22")
 Button/styles/pressed = SubResource("StyleBoxFlat_lxxeq")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_j2q5q")
-RichTextLabel/font_sizes/normal_font_size = 18
-RichTextLabel/fonts/normal_font = ExtResource("1_k4bkh")
+RichTextLabel/font_sizes/bold_font_size = 35
+RichTextLabel/font_sizes/bold_italics_font_size = 35
+RichTextLabel/font_sizes/italics_font_size = 35
+RichTextLabel/font_sizes/mono_font_size = 35
+RichTextLabel/font_sizes/normal_font_size = 35
+RichTextLabel/fonts/normal_font = ExtResource("2_1kkb6")

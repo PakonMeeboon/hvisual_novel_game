@@ -1,8 +1,8 @@
 extends AudioStreamPlayer
 
 const  sounds : Dictionary = {
-	"male" : preload("res://assets/sfx-blipmale.wav"),
-	"female" : preload("res://assets/sfx-blipfemale.wav")
+	"male" : preload("res://assets/index-message_deep.mp3"),
+	"female" : preload("res://assets/index-message_beep_tick.mp3")
 	
 }
 

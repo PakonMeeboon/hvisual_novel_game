@@ -8,24 +8,20 @@
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2y5r"]
 content_margin_left = 40.0
-content_margin_top = 20.0
+content_margin_top = 30.0
 content_margin_right = 20.0
 content_margin_bottom = 20.0
 bg_color = Color(0, 0, 0, 0.15686275)
 
 [sub_resource type="LabelSettings" id="LabelSettings_mtxtx"]
 font = ExtResource("5_fq5rq")
-font_size = 40
+font_size = 48
 
 [node name="DialogUI" type="Control" unique_id=1051924730]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -16.0
-offset_top = -10.0
-offset_right = -16.0
-offset_bottom = -10.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_ewnsd")
@@ -52,10 +48,10 @@ anchor_left = 0.5
 anchor_top = 0.347
 anchor_right = 0.5
 anchor_bottom = 0.347
-offset_left = -400.0
-offset_top = -168.856
-offset_right = 400.0
-offset_bottom = 219.16
+offset_left = -425.0
+offset_top = -163.856
+offset_right = 425.0
+offset_bottom = 279.14398
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -65,49 +61,64 @@ layout_mode = 2
 theme_override_constants/separation = 40
 
 [node name="Button" parent="ChoiceContainer/Choicelist" unique_id=2026943294 instance=ExtResource("3_06lel")]
-visible = false
-custom_minimum_size = Vector2(800, 70)
 layout_mode = 2
 
-[node name="dialog_box" type="PanelContainer" parent="." unique_id=651725951]
+[node name="Control" type="Control" parent="." unique_id=2066207186]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="all_dialog_box" type="Control" parent="." unique_id=109572815]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="dialog_box" type="PanelContainer" parent="all_dialog_box" unique_id=651725951]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -624.0
-offset_top = -254.0
-offset_right = 656.0
-offset_bottom = 10.0
+offset_left = -20.0
+offset_top = 370.0
+offset_right = 1132.0
+offset_bottom = 608.0
 grow_horizontal = 2
 grow_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_a2y5r")
 
-[node name="Dialogline" type="RichTextLabel" parent="dialog_box" unique_id=1770584735]
+[node name="Dialogline" type="RichTextLabel" parent="all_dialog_box/dialog_box" unique_id=1770584735]
 unique_name_in_owner = true
 layout_mode = 2
 bbcode_enabled = true
 text = " [b]this[/b] [i]is [/i] my[wave] d[/wave][shake]ialog[shake]"
 
-[node name="speaker_box" type="Control" parent="." unique_id=558617931]
+[node name="speaker_box" type="Control" parent="all_dialog_box" unique_id=558617931]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
-offset_left = 18.0
-offset_top = -320.0
-offset_right = 235.76501
-offset_bottom = -256.0
+offset_left = 2.0
+offset_top = 304.0
+offset_right = 287.0
+offset_bottom = 368.0
 grow_vertical = 0
 
-[node name="Polygon2D" type="Polygon2D" parent="speaker_box" unique_id=674022446]
-position = Vector2(-2.9999998, 0)
-scale = Vector2(1.155, 1.32)
+[node name="Polygon2D" type="Polygon2D" parent="all_dialog_box/speaker_box" unique_id=674022446]
+position = Vector2(-2, 0)
+scale = Vector2(1.4449999, 1.32)
 color = Color(0.078431375, 0.078431375, 0.078431375, 0.23529412)
-polygon = PackedVector2Array(0, 0, 175, 0, 200, 50, 0, 50)
+polygon = PackedVector2Array(0, 0, 175, 0, 200, 50, 0, 50, 0, 24.985323)
 
-[node name="SpeakerName" type="Label" parent="speaker_box" unique_id=1028429806]
+[node name="SpeakerName" type="Label" parent="all_dialog_box/speaker_box" unique_id=1028429806]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
@@ -125,15 +136,3 @@ theme = ExtResource("1_ewnsd")
 text = "name"
 label_settings = SubResource("LabelSettings_mtxtx")
 horizontal_alignment = 1
-
-[node name="Control" type="Control" parent="." unique_id=2066207186]
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -40.0
-offset_top = -40.0
-grow_horizontal = 0
-grow_vertical = 0
